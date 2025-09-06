@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>个人作品集</title>
+  <link href="https://fonts.googleapis.com/css2?family=Lora:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <nav id="navbar">
+    <div class="container">
+  <a id="nav-logo" href="index.html">Yimeng's Page</a>
+      <div id="nav-links">
+        <a href="#" class="nav-link active" id="nav-projects">项目</a>
+        <a href="#" class="nav-link" id="nav-about">关于</a>
+        <a href="#" class="nav-link" id="nav-resume">简历</a>
+      </div>
+    </div>
+  </nav>
+  <main id="spa-main">
+    <section id="spa-projects" class="spa-section active">
+      <div id="hero">
+        <img id="hero-avatar" alt="avatar" />
+        <h1 id="hero-name"></h1>
+        <p id="hero-tagline"></p>
+        <div id="hero-socials"></div>
+      </div>
+  <h2 class="section-title" id="projects-title">Projects</h2>
+      <div id="project-cards-container"></div>
+    </section>
+    <section id="spa-about" class="spa-section">
+      <div id="about-content"></div>
+    </section>
+    <section id="spa-resume" class="spa-section">
+      <h2 class="section-title">简历</h2>
+      <iframe src="assets/docs/resume.pdf"></iframe>
+      <div class="resume-actions">
+        <a href="assets/docs/resume.pdf" target="_blank">在新标签页中打开</a>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <div id="footer-copyright"></div>
+      <div id="footer-socials"></div>
+    </div>
+  </footer>
+</body>
+</html>

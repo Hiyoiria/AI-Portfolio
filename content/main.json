@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "name": "Yimeng",
+    "tagline": "AI|Game|Social Science, 爱|有趣|真实人间",
+    "avatar": "assets/images/common/myicon.png"
+  },
+  "socialLinks": [
+    { "name": "LinkedIn", "url": "https://www.linkedin.com/in/yimeng-wu-002855356/", "icon": "" },
+    { "name": "GitHub", "url": "https://github.com/Hiyoiria", "icon": "" },
+    { "name": "Email", "url": "mailto:irianbow@163.com", "icon": "" }
+  ],
+  "about": {
+    "title": "关于我",
+    "markdownFile": "content/about.md"
+  },
+  "projects": [
+    {
+      "id": "Chat_selector",
+      "title": "AI 对话剪藏插件",
+      "summary": "一个AI 对话剪藏插件，旨在优化用户与 AI ChatBot的交互体验",
+      "cover": "assets/images/projects/Chat_selector/cover.jpg",
+      "skills": ["AI ChatBot", "浏览器插件"],
+      "metaTags": ["交互设计", "剪藏工具"],
+      "markdownFile": "content/projects/Chat_selector.md"
+    },
+    {
+      "id": "Catalyst",
+      "title": "Catalyst",
+      "summary": "一个保护写作心流的AI Note",
+      "cover": "assets/images/projects/Catalyst/cover.jpg",
+      "skills": ["HCI","AI Note","Chat-reorganized"],
+      "metaTags": ["知识管理"],
+      "markdownFile": "content/projects/Catalyst.md"
+    },
+    {
+      "id": "Email_booster",
+      "title": "Email Booster",
+      "summary": "一个工作环境的模拟邮件数据生成、发送与分析系统",
+      "cover": "assets/images/projects/Email_booster/cover.jpg",
+      "skills": ["n8n","Data Mock"],
+      "metaTags": ["邮件生成"],
+      "markdownFile": "content/projects/Email_booster.md"
+    },
+    {
+      "id": "Lyric_learner",
+      "title": "Lyric Learner",
+      "summary": "让AI做你的语言教师，使用外语歌来学习外语",
+      "cover": "assets/images/projects/Lyric_learner/cover.jpg",
+      "skills": ["Cursor","Webpage","DataBase"],
+      "metaTags": ["外语学习"],
+      "markdownFile": "content/projects/Lyric_learner.md"
+    },
+    {
+      "id": "Rednote_collector",
+      "title": "Rednote Collector",
+      "summary": "从小红书到被大模型summary后的飞书表格项，好用的剪藏工具",
+      "cover": "assets/images/projects/Rednote_collector/cover.jpg",
+      "skills": ["coze","剪藏"],
+      "metaTags": ["快捷指令","工作流"],
+      "markdownFile": "content/projects/Rednote_collector.md"
+    },
+    {
+      "id": "Simple_timer",
+      "title": "Simple Timer",
+      "summary": "一个简单而可爱的微信小程序计时器",
+      "cover": "assets/images/projects/Simple_timer/cover.jpg",
+      "skills": ["Cursor","Time management"],
+      "metaTags": ["小程序","Gamification"],
+      "markdownFile": "content/projects/Simple_timer.md"
+    }
+  ]
+}
